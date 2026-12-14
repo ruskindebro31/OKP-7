@@ -1,0 +1,15 @@
+build/
+debug/
+release/
+*.user
+*.o
+moc_*
+qrc_*
+ui_*
+*.exe
+Makefile
+.qmake.stash
+object_script.*
+.vs/
+*.pro.user
+session.txt

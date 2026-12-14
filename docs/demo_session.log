@@ -1,0 +1,21 @@
+[CREATE] DigitFilter
+[CREATE] HotkeyFilter (уровень приложения)
+Готово. Поле «цифры» защищено фильтром; хоткеи Ctrl+S/N/F глобальные.
+[BLOCK] символ «a»
+[BLOCK] символ «b»
+[BLOCK] символ «c»
+[DEMO] В защищённое поле отправлено "abc123", текст поля: "123"
+[BLOCK] вставка из буфера: «abc»
+[DEMO] Ctrl+V с буфером "abc" обработан, текст поля: "123"
+[FILTER] снят с digitEdit (буквы снова проходят)
+[FILTER] установлен на digitEdit
+[BLOCK] символ «y»
+[DEMO] После toggle фильтра текст поля: "123x"
+[HOTKEY] Ctrl+F перехвачен на уровне приложения
+[FIND] Ctrl+F обработан (демо-режим)
+[NEW] новая сессия (Ctrl+N)
+[SAVE] сессия сохранена в session.txt (Ctrl+S)
+[EVENT] окно активировано (event())
+[CLOSE] accept (auto-demo)
+[EVENT] окно деактивировано (event())
+[DESTROY] MainWindow
